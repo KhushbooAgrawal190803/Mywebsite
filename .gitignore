@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Original source files (converted versions live in images/)
+Grad pic.heic
+headshot.jpeg
+
+# Resume binary (Pages doc)
+*.pages
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+.env

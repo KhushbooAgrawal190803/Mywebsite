@@ -6,8 +6,8 @@
 /* ---------------- 1. CONFIG — edit your links here ---------------- */
 const CONFIG = {
   email:     "ka2859@stern.nyu.edu",
-  linkedin:  "https://www.linkedin.com/in/khushboo-agrawal/",
-  github:    "https://github.com/",
+  linkedin:  "https://www.linkedin.com/in/khushboo-agrawal-7b3b10265/",
+  github:    "https://github.com/KhushbooAgrawal190803",
   resumeUrl: "./resume.pdf",   // drop your PDF next to index.html, or paste a full URL
 };
 

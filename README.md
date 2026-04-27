@@ -98,19 +98,21 @@ Small content tweaks:
 
 ## Deploy (free)
 
-### GitHub Pages
+### GitHub Pages (this repo)
 
-```bash
-cd khushboo-portfolio
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/<your-handle>/<repo>.git
-git push -u origin main
-```
+Live site (after you enable Pages once — see below):
 
-Then **Settings → Pages → Deploy from branch → `main` / `root`**.
+**https://khushbooagrawal190803.github.io/Mywebsite/**
+
+This repo includes [`.github/workflows/pages.yml`](.github/workflows/pages.yml). On every push to `main`, GitHub Actions builds and deploys the static files.
+
+**One-time setup on GitHub**
+
+1. Open [Mywebsite → Settings → Pages](https://github.com/KhushbooAgrawal190803/Mywebsite/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+3. Push to `main` (or re-run the workflow from the **Actions** tab). The first deploy can take a minute or two.
+
+If you prefer branch deploys instead, delete the workflow file and use **Source → Deploy from a branch → `main` / `/ (root)`**.
 
 ### Netlify / Vercel (drag & drop)
 
